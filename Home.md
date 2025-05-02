@@ -16,6 +16,6 @@ Este repositorio es una colección organizada de ejercicios, mini proyectos, tip
 
 
 ### empieza aqui:
- 1. El DOM y JavaScript
+ 1. [El dom y Javascript](https://github.com/lizethcas/javascript-universe/wiki/DOM-Y-JAVASCRIPT)
 
 
