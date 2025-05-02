@@ -17,7 +17,6 @@ document.body.appendChild(newElement); // Lo agrega al final del <body>
 
 ### También puedes insertar HTML directamente:
 
-> ⚠️ Nota: usar `innerHTML` puede representar riesgos de seguridad si se insertan datos sin validar.
 
 ```js
 const list = document.querySelector('.list');
