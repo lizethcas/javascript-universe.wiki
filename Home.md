@@ -16,7 +16,7 @@ Este repositorio es una colección organizada de ejercicios, mini proyectos, tip
 
 🧩 Archivos por temas: variables, funciones, arrays, objetos, eventos...
 
-
+### inicia aqui:
 - [Inicio](Home)
-  - [DOM y JavaScript](DOM-y-JAVASCRIPT)
+  - [1.8 DOM y JavaScript](DOM-y-JAVASCRIPT)
 
