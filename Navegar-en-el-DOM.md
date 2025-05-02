@@ -75,5 +75,5 @@ console.log(listItems); // Imprime una colección de todos los elementos hijos d
 > ℹ️ Es interesante:
 > 
 > Las colecciones DOM como childNodes y children son pseudo-arrays (NodeList), no tienen la mayoría de los métodos array.
->
-> 
+
+
