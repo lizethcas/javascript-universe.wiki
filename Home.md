@@ -1,3 +1,5 @@
+
+
 # Bienvenida/o al universo de JavaScript 🚀
 
 Este repositorio es una colección organizada de ejercicios, mini proyectos, tips y retos para dominar los fundamentos y explorar el potencial de JavaScript, desde lo básico hasta temas intermedios. Ideal para quienes están aprendiendo o reforzando lógica de programación con JS como lenguaje base.
@@ -15,7 +17,6 @@ Este repositorio es una colección organizada de ejercicios, mini proyectos, tip
 🧩 Archivos por temas: variables, funciones, arrays, objetos, eventos...
 
 
-### empieza aqui:
- 1. [El dom y Javascript](https://github.com/lizethcas/javascript-universe/wiki/DOM-Y-JAVASCRIPT)
-
+- [Inicio](Home)
+  - [DOM y JavaScript](DOM y JAVASCRIPT)
 
