@@ -19,7 +19,9 @@ DOM proporciona una amplia gama de opciones para manipular un elemento y su cont
 
 Para navegar por esta jerarquía, los elementos tienen que tener las siguientes propiedades
 
+Javascript:
 ```js
+
 elem.parentNode               // padre
 elem.childNodes               // todos los hijos (incluye texto)
 elem.children                 // solo hijos tipo elemento
@@ -31,3 +33,47 @@ elem.previousSibling          // hermano anterior (incluye texto)
 elem.previousElementSibling   // hermano anterior tipo elemento
 elem.nextSibling              // hermano siguiente (incluye texto)
 elem.nextElementSibling       // hermano siguiente tipo elemento
+
+```
+
+---
+
+### Ejemplo:
+
+HTML:
+```html
+<ul class="list">
+  <li>First item</li>
+  <li>Second item</li>
+  <li>Third item</li>
+  <li>Fourth item</li>
+  <li>Fifth item</li>
+</ul>
+
+```
+
+Javascript:
+```js
+console.log(document); // Imprime el objeto completo del documento HTML (DOM), que representa toda la página.
+
+const body =document.body;
+console.log(document.body); // Imprime el elemento <body> del documento, tiene todo el contenido visible de la pagina
+
+const list = document.querySelector(".list");
+console.log(list); // Imprime el primer elemento que tenga la clase "list"
+
+const firstListItem = list.firstElementChild;
+console.log(firstListItem); // Imprime el primer hijo del <ul>, es decir, el primer <li> ("First item").
+
+const lastListItem = list.lastElementChild;
+console.log(lastListItem); // Imprime el último hijo del <ul>, es decir, el último <li> ("Fifth item").
+
+const listItems = list.children;
+console.log(listItems); // Imprime una colección de todos los elementos hijos del <ul>, que son los <li> ("First item", "Second item", etc.).
+```
+
+> ℹ️ Es interesante:
+> 
+> Las colecciones DOM como childNodes y children son pseudo-arrays (NodeList), no tienen la mayoría de los métodos array.
+>
+> 

@@ -19,4 +19,5 @@ Este repositorio es una colección organizada de ejercicios, mini proyectos, tip
 ### inicia aqui:
 - [Inicio](Home)
   - [1.8 DOM y JavaScript](DOM-y-JAVASCRIPT)
+    -[Navegar en el dom](Navegar-en-el-dom)  
 
