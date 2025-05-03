@@ -118,15 +118,11 @@ element.innerHTML = '<h1>Título</h1><p>Contenido</p>';
 
 ### Advertencias importantes:
 
-1. **Seguridad**: 
-   - Usar `innerHTML` con contenido no confiable puede exponer tu aplicación a ataques XSS (Cross-Site Scripting).
-   - Nunca uses `innerHTML` con datos proporcionados por usuarios sin sanitizarlos primero.
-
-2. **Rendimiento**:
+1. **Rendimiento**:
    - Cada vez que se modifica `innerHTML`, el navegador debe reparsear y reconstruir el DOM.
    - Esto puede ser costoso en términos de rendimiento, especialmente con grandes cantidades de contenido.
 
-3. **Eventos**:
+2. **Eventos**:
    - Los elementos creados con `innerHTML` pierden sus manejadores de eventos.
    - Se requiere volver a asignar los event listeners después de modificar el contenido.
 
@@ -151,23 +147,6 @@ element.innerHTML = '<h1>Título</h1><p>Contenido</p>';
    element.textContent = `Hola, ${name}!`;
    ```
 
-4. **Librerías de sanitización**:
-   - Usa librerías como DOMPurify para sanitizar HTML antes de usar `innerHTML`:
-   ```js
-   const cleanHTML = DOMPurify.sanitize(userInput);
-   element.innerHTML = cleanHTML;
-   ```
-
-### Cuándo usar `innerHTML`:
-- Cuando necesitas insertar HTML complejo que no puede ser creado fácilmente con métodos DOM.
-- Cuando trabajas con contenido HTML pre-sanitizado y confiable.
-- En situaciones donde el rendimiento no es crítico.
-
-### Cuándo evitar `innerHTML`:
-- Con datos de usuario sin sanitizar.
-- En bucles o actualizaciones frecuentes.
-- Cuando solo necesitas manipular texto.
-- En aplicaciones donde la seguridad es una prioridad.
 ### Anexo
 
 El cambio de elem.innerHTML eliminará completamente y volverá a crear todos los descendientes del elemento elem. Si el elemento no está inicialmente vacío, habrá costes adicionales para serializar el marcado existente, lo cual es malo.
