@@ -34,6 +34,11 @@ elem.previousElementSibling   // hermano anterior tipo elemento
 elem.nextSibling              // hermano siguiente (incluye texto)
 elem.nextElementSibling       // hermano siguiente tipo elemento
 
+// Acceso a elementos de formularios
+form.elements                 // colección de todos los elementos del formulario
+form.elements.name            // acceso directo a un elemento por su atributo name
+form.elements[name]           // acceso dinámico a un elemento por su name
+
 ```
 
 ---
