@@ -5,7 +5,7 @@ Los eventos se utilizan para responder a las acciones del usuario y ejecutar el 
 
 Hay muchos tipos de eventos:
 
-- de ratón, de teclado.
+- de mouse, de teclado.
 - de elementos de formulario
 - de carga de imágenes
 - de portapapeles
