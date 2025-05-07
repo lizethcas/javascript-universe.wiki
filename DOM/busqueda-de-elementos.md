@@ -10,3 +10,5 @@
 - `document.querySelectorAll('selector')` – Devuelve **todos** los elementos que coincidan con un selector CSS (como una NodeList).
 
 > 💡 Recuerda: los que devuelven múltiples elementos (`getElementsBy*`, `querySelectorAll`) requieren conversión a array para usar métodos como `map()` o `filter()`.
+
+Siguiente: [ Propiedades y atributos](propiedades-y-atributos)

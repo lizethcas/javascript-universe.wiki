@@ -30,3 +30,4 @@ A continuación, un resumen con los métodos más comunes para seleccionar eleme
 > // o
 > const array = [...collection];
 > ```
+Siguiente: [Búsqueda de elementos](busqueda-de-elementos)

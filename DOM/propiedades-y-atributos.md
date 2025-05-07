@@ -211,3 +211,7 @@ const markup = newTechnologies
 list.insertAdjacentHTML("beforeend", markup);
 list.insertAdjacentHTML("beforebegin", "<h2>Popular technologies</h2>");
  ```
+
+ Siguiente: [Creación y eliminación de elementos](Creacion-y-eliminacion-de-elementos)
+
+ Siguiente:  Siguiente: [Eventos](../eventos/Eventos)
